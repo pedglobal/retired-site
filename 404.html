@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>This site is retired</title>
+  <style>
+    body { font-family: system-ui, sans-serif; text-align: center; padding: 20vh 1rem; }
+  </style>
+</head>
+<body>
+  <h1>This site is retired</h1>
+  <p><a id="page" href="https://web.archive.org/web/*/freethoughtdebater.com">View the archived page on the Wayback Machine</a></p>
+  <p><a href="https://web.archive.org/web/*/freethoughtdebater.com">Browse the whole archived site</a></p>
+
+  <script>
+    var path = location.pathname + location.search;
+    if (path !== "/") {
+      document.getElementById("page").href =
+        "https://web.archive.org/web/2/https://freethoughtdebater.com" + path;
+    }
+  </script>
+</body>
+</html>
